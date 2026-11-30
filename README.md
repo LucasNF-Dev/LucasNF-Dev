@@ -15,7 +15,7 @@
 ### 🧠 Currently Learning
 
 
-'m a Software Engineering student at the University of Brasília (UnB) and a Cybersecurity Intern at IronFence AI, working at the intersection of cybersecurity, artificial intelligence, and automation.
+I'm a Software Engineering student at the University of Brasília (UnB) and a Cybersecurity Intern at IronFence AI, working at the intersection of cybersecurity, artificial intelligence, and automation.
 
 My current focus is on vulnerability assessment, penetration testing, and the development of AI-powered security tools and agents.
 
