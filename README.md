@@ -15,28 +15,39 @@
 ### 🧠 Currently Learning
 
 
-Since I started revisiting the fundamentals of computer science to build a stronger technical foundation, I’ve become interested in many different areas of computing.
+'m a Software Engineering student at the University of Brasília (UnB) and a Cybersecurity Intern at IronFence AI, working at the intersection of cybersecurity, artificial intelligence, and automation.
 
-Right now, I’m focused on strengthening my core skills through C, data structures, algorithms, memory management, and low-level programming, while gradually shaping my path toward a career in cybersecurity.
+My current focus is on vulnerability assessment, penetration testing, and the development of AI-powered security tools and agents.
 
-Networking is also an area that caught my attention. Although I’m keeping it on hold for now to focus on C, I plan to come back to it through projects that combine both areas, especially working with sockets, network communication, and lower-level networking concepts.
+Alongside my professional experience, I'm strengthening my technical foundation in computer networking, Linux, web security, log analysis, data structures, and low-level programming. I'm also interested in exploring digital forensics and reverse engineering.
 
-This GitHub is where I’ll document that journey — updating what I’m learning, experimenting with, and building as I progress.
+This GitHub serves as a space to document my technical journey, share personal projects, experiment with new technologies, and put what I learn into practice.
 
+### 🛠️ TECHNICAL SKILLS
 
-### 🛠 TECHNICAL SKILLS
-
-**Languages:**
+**Languages & Scripting:**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=python,c,java,bash" />
 </p>
 
-**Tools:**
+**Development & Infrastructure:**
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> &nbsp;
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=linux,arch,docker,git,github,gitlab,vscode" />
+</p>
+
+**Cybersecurity:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Nmap-004170?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQLmap-CC0000?style=for-the-badge" />
+</p>
+
+**AI & Automation:**
+<p align="left">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-000000?style=for-the-badge" />
 </p>
 
 **Education:** 🎓 *Software Engineering Student at University of Brasília (5th Semester).*
